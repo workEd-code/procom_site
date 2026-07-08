@@ -1,0 +1,28 @@
+:root {
+  --color-primario: #2d1b4e;
+  --color-secundario: #e61a6e;
+  --color-acento: #ffb400;
+  --color-fondo: #fcf9f2;
+  --color-texto: #2d1b4e;
+  --color-texto-claro: #5a4e6b;
+  --color-borde: #ddd0c8;
+  --fuente-titulos: 'Playfair Display', serif;
+  --fuente-texto: 'Lora', serif;
+  --border-radius: 0px;
+  --sombra-suave: 6px 6px 0 rgba(230,26,110,0.2);
+  --sombra-media: 10px 10px 0 rgba(230,26,110,0.3);
+}
+body { background-image: radial-gradient(circle at 20% 50%, rgba(230,26,110,0.03) 0%, transparent 50%); }
+.tipo-sobre-mi, .tipo-testimonios { background-color: #fffbf5; border-top: 2px solid var(--color-secundario); border-bottom: 2px solid var(--color-secundario); }
+.hero-contenido::before { background: rgba(45,27,78,0.7); }
+.hero-texto h1 { font-style: italic; font-weight: 900; }
+.tarjeta-servicio { box-shadow: 6px 6px 0 var(--color-secundario); transition: all 0.2s; }
+.tarjeta-servicio:hover { transform: translate(-3px, -3px); box-shadow: 10px 10px 0 var(--color-secundario); }
+.testimonio blockquote::before { content: '“'; font-size: 4rem; font-family: var(--fuente-titulos); color: var(--color-secundario); position: absolute; left: -10px; top: -20px; opacity: 0.5; }
+#toggle-menu { background: var(--color-secundario); color: white; border-radius: 0; box-shadow: 4px 4px 0 var(--color-primario); }
+#menu-lateral { background: linear-gradient(160deg, #2d1b4e, #4a1942); border-right: 2px solid var(--color-secundario); font-family: var(--fuente-texto); }
+#menu-lateral nav a { font-family: var(--fuente-titulos); border-bottom: 1px dashed rgba(255,255,255,0.2); }
+#menu-lateral nav a:hover { color: #ffb400; }
+.menu-contacto { border-top: 2px solid var(--color-secundario); background: rgba(255,255,255,0.05); margin: 0 -1.5rem -2rem; padding: 1.5rem; }
+.menu-contacto h3 { color: #ffb400; font-style: italic; }
+.menu-redes-linea .icono-solo, .menu-contacto .icono-solo { background: var(--color-secundario); color: white; border-radius: 0; }

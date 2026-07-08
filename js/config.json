@@ -1,0 +1,280 @@
+{
+  "version": "1.0-servicios",
+  "metadata": {
+    "title": "ProCom | Tu socio en tecnología – Soluciones informáticas integrales",
+    "description": "Desde 1998 brindando mantenimiento, desarrollo de software, redes y consultoría TI. Somos el departamento tecnológico que tu empresa necesita.",
+    "favicon": "assets/favicon/Procom-Vector.ico"
+  },
+  "theme": {
+    "colorPrimario": "#0d2b4b",
+    "colorSecundario": "#1d5a8a",
+    "colorAcento": "#f0b323",
+    "fuenteTitulos": "Montserrat, sans-serif",
+    "fuenteTexto": "Open Sans, sans-serif"
+  },
+  "sitio": {
+    "nombre": "ProCom",
+    "nombreCorto": "ProCom",
+    "profesion": "Soluciones Tecnológicas Integrales",
+    "ubicacion": "Chihuahua, Chihuahua, México",
+    "telefono": "614 426 5711",
+    "email": "soporte@procom2000.com.mx",
+    "eslogan": "Tu socio en tecnología",
+    "portafolioActivo": true
+  },
+  "redesSociales": [
+    { "nombre": "WhatsApp", "url": "https://wa.me/526141423069", "icono": "whatsapp" },
+    { "nombre": "LinkedIn", "url": "https://linkedin.com/company/procom", "icono": "linkedin" },
+    { "nombre": "Facebook", "url": "https://www.facebook.com/ProcomChihuahua/", "icono": "facebook" }
+  ],
+  "secciones": [
+    {
+      "id": "inicio",
+      "etiquetaHtml": "header",
+      "tipo": "hero",
+      "orden": 1,
+      "visible": true,
+      "menuIcono": "bi bi-house-door-fill",
+      "propiedades": {
+        "titulo": "Tu empresa necesita tecnología confiable. Nosotros la hacemos posible.",
+        "texto": "Más de 25 años resolviendo problemas informáticos y ahora expandimos nuestras soluciones: desarrollo a medida, nube, redes y soporte integral. Siempre con el respaldo de un equipo humano comprometido.",
+        "imagenFondo": "assets/images/header/ProCom_Hero.png",
+        "botonPrincipal": { "texto": "Solicita una consultoría gratuita", "enlace": "#contacto" }
+      }
+    },
+    {
+      "id": "sobre-mi",
+      "etiquetaHtml": "section",
+      "tipo": "sobre-mi",
+      "orden": 2,
+      "visible": true,
+      "menuIcono": "bi bi-people-fill",
+      "propiedades": {
+        "imagen": "assets/images/profile/Profile_Procom.png",
+        "texto": "Somos <strong>ProCom</strong>, una empresa mexicana con presencia desde 1998. Nacimos para dar solución a cualquier problema de informática y comunicaciones, y hoy evolucionamos para ofrecer mucho más: desarrollo de software a la medida, gestión de plataformas en la nube, cableado estructurado y soluciones de redes. Nuestro equipo multidisciplinario se capacita constantemente para garantizar un servicio de excelencia, cuidando siempre la ética, la imagen y la mejora continua. Creemos en el valor del recurso humano y en construir relaciones de largo plazo con cada cliente.",
+        "alineacionImagen": "izquierda"
+      }
+    },
+    {
+      "id": "servicios",
+      "etiquetaHtml": "section",
+      "tipo": "servicios",
+      "orden": 3,
+      "visible": true,
+      "menuIcono": "bi bi-tools",
+      "propiedades": {
+        "tituloSeccion": "Servicios",
+        "columnas": 4,
+        "items": [
+          {
+            "icono": "assets/images/servicios/technical-specialist-svgrepo-com.svg",
+            "titulo": "Mantenimiento Correctivo y Preventivo",
+            "descripcion": "Reparación y optimización de equipos de cómputo, impresoras y dispositivos periféricos. ¡Tu computadora siempre funcionando!",
+            "enlace": "portafolio/?categoria=Mantenimiento"
+
+          },
+          {
+            "icono": "assets/images/servicios/rectangle-code-svgrepo-com.svg",
+            "titulo": "Desarrollo de Software a Medida",
+            "descripcion": "Creamos aplicaciones y sistemas personalizados que automatizan procesos y mejoran la productividad de tu negocio.",
+            "enlace": "portafolio/?categoria=Desarrollo"
+          },
+          {
+            "icono": "assets/images/servicios/cloud-up-arrow-svgrepo-com.svg",
+            "titulo": "Gestión de Plataformas en la Nube",
+            "descripcion": "Migración, administración y seguridad de tus datos en la nube. Acceso seguro desde cualquier lugar.",
+            "enlace": "portafolio/?categoria=Nube"
+          },
+          {
+            "icono": "assets/images/servicios/diagram-project-svgrepo-com.svg",
+            "titulo": "Cableado Estructurado y Soluciones de Redes",
+            "descripcion": "Diseño e instalación de infraestructura de red alámbrica e inalámbrica para máxima conectividad y velocidad.",
+            "enlace": "portafolio/?categoria=Redes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proceso",
+      "etiquetaHtml": "section",
+      "tipo": "proceso",
+      "orden": 4,
+      "visible": true,
+      "menuIcono": "bi bi-diagram-3-fill",
+      "propiedades": {
+        "tituloSeccion": "Nuestra metodología de trabajo",
+        "subtitulo": "Un proceso simple, transparente y orientado a resultados",
+        "pasos": [
+          {
+            "numero": "01",
+            "icono": "assets/images/proceso/doctor-svgrepo-com.svg",
+            "titulo": "Diagnóstico sin costo",
+            "descripcion": "Escuchamos tus necesidades y evaluamos tu infraestructura actual para detectar áreas de oportunidad."
+          },
+          {
+            "numero": "02",
+            "icono": "assets/images/proceso/measure-building-height-top-base-svgrepo-com.svg",
+            "titulo": "Propuesta a tu medida",
+            "descripcion": "Diseñamos un plan de trabajo con servicios, tiempos y presupuesto claro."
+          },
+          {
+            "numero": "03",
+            "icono": "assets/images/proceso/work-site-svgrepo-com.svg",
+            "titulo": "Implementación profesional",
+            "descripcion": "Ejecutamos las soluciones con técnicos certificados y herramientas de vanguardia."
+          },
+          {
+            "numero": "04",
+            "icono": "assets/images/proceso/work-svgrepo-com.svg",
+            "titulo": "Soporte y seguimiento continuo",
+            "descripcion": "Monitoreamos los resultados y ofrecemos mantenimiento preventivo para evitar fallas futuras."
+          }
+        ]
+      }
+    },
+    {
+      "id": "clientes",
+      "etiquetaHtml": "section",
+      "tipo": "clientes",
+      "orden": 5,
+      "visible": true,
+      "menuIcono": "bi bi-building",
+      "propiedades": {
+        "tituloSeccion": "Empresas que confían en ProCom",
+        "subtitulo": "Desde pequeñas empresas hasta grandes corporaciones",
+        "columnas": 5,
+        "items": [
+          { "logo": "assets/imagenes/clientes/logo-cliente1.png", "nombre": "Grupo Industrial del Norte" },
+          { "logo": "assets/imagenes/clientes/logo-cliente2.png", "nombre": "Logística Inteligente S.A." },
+          { "logo": "assets/imagenes/clientes/logo-cliente3.png", "nombre": "Consultores Asociados MX" },
+          { "logo": "assets/imagenes/clientes/logo-cliente4.png", "nombre": "Distribuidora Nacional de Alimentos" },
+          { "logo": "assets/imagenes/clientes/logo-cliente5.png", "nombre": "TechSolutions México" }
+        ]
+      }
+    },
+    {
+      "id": "testimonios",
+      "etiquetaHtml": "section",
+      "tipo": "testimonios",
+      "orden": 6,
+      "visible": true,
+      "menuIcono": "bi bi-chat-quote-fill",
+      "propiedades": {
+        "tituloSeccion": "Lo que dicen nuestros clientes",
+        "items": [
+          {
+            "texto": "ProCom no solo repara equipos; ahora nos desarrollaron un sistema de inventarios que nos ahorró horas de trabajo. Su evolución es evidente y su soporte es de primera.",
+            "autor": "Lic. Mariana Fuentes",
+            "cargo": "Directora de Operaciones",
+            "foto": "assets/imagenes/testimonios/cliente1.jpg"
+          },
+          {
+            "texto": "Confiamos en ellos para el cableado de nuestra nueva oficina y la migración a la nube. Profesionales, puntuales y muy atentos a los detalles.",
+            "autor": "Ing. Ricardo Montoya",
+            "cargo": "CEO, Grupo Industrial del Norte",
+            "foto": "assets/imagenes/testimonios/cliente2.jpg"
+          },
+          {
+            "texto": "Nuestra empresa creció y necesitábamos un socio tecnológico que entendiera nuestras necesidades. ProCom se ha convertido en ese aliado estratégico.",
+            "autor": "Mtro. Javier Saldívar",
+            "cargo": "Socio Director",
+            "foto": "assets/imagenes/testimonios/cliente3.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-secundario",
+      "etiquetaHtml": "section",
+      "tipo": "cta",
+      "orden": 7,
+      "visible": true,
+      "mostrarEnMenu": false,
+      "propiedades": {
+        "titulo": "¿Listo para modernizar tu empresa con tecnología de punta?",
+        "texto": "Solicita hoy tu diagnóstico gratuito y descubre cómo podemos optimizar tu operación.",
+        "boton": { "texto": "Quiero mi diagnóstico gratis", "enlace": "#contacto" },
+        "fondoColor": "#0d2b4b"
+      }
+    },
+    {
+      "id": "faq",
+      "etiquetaHtml": "section",
+      "tipo": "faq",
+      "orden": 8,
+      "visible": true,
+      "menuIcono": "bi bi-patch-question-fill",
+      "propiedades": {
+        "tituloSeccion": "Preguntas frecuentes",
+        "preguntas": [
+          {
+            "pregunta": "¿Qué diferencia a ProCom de otros proveedores de TI?",
+            "respuesta": "No solo reparamos equipos. Somos un socio tecnológico integral: desarrollamos software, gestionamos la nube, instalamos redes y damos soporte continuo. Además, nos respaldan más de 25 años de experiencia y un equipo humano altamente capacitado."
+          },
+          {
+            "pregunta": "¿Ofrecen servicios para empresas pequeñas?",
+            "respuesta": "Sí. Trabajamos con negocios de cualquier tamaño, desde pequeños comercios hasta corporativos. Adaptamos nuestras soluciones a tu presupuesto y necesidades reales."
+          },
+          {
+            "pregunta": "¿Cómo es el proceso de diagnóstico gratuito?",
+            "respuesta": "Uno de nuestros especialistas visita tus instalaciones o realiza una videollamada para entender tu infraestructura y objetivos. Luego te entregamos una propuesta sin compromiso."
+          },
+          {
+            "pregunta": "¿Brindan soporte remoto o solo presencial?",
+            "respuesta": "Ambos. Contamos con herramientas de acceso remoto seguro para resolver incidencias de inmediato, y también asistencia en sitio cuando se requiere."
+          },
+          {
+            "pregunta": "¿Qué tipo de software desarrollan?",
+            "respuesta": "Creamos sistemas a la medida: puntos de venta, control de inventarios, CRM, gestión de nóminas, plataformas web y más. Nos adaptamos a los procesos de tu empresa."
+          }
+        ]
+      }
+    },
+    {
+      "id": "contacto",
+      "etiquetaHtml": "footer",
+      "tipo": "contacto",
+      "orden": 9,
+      "visible": true,
+      "menuIcono": "bi bi-envelope-paper-fill",
+      "propiedades": {
+        "formulario": {
+          "campos": [
+            {
+              "nombre": "nombre",
+              "tipo": "text",
+              "placeholder": "Tu nombre completo",
+              "requerido": true
+            },
+            {
+              "nombre": "email",
+              "tipo": "email",
+              "placeholder": "tu@correo.com",
+              "requerido": true
+            },
+            {
+              "nombre": "telefono",
+              "tipo": "tel",
+              "placeholder": "Teléfono de contacto (opcional)",
+              "requerido": false
+            },
+            {
+              "nombre": "mensaje",
+              "tipo": "textarea",
+              "placeholder": "Descríbenos qué necesitas o qué te gustaría mejorar con tecnología...",
+              "requerido": true
+            }
+          ],
+          "botonTexto": "Enviar mensaje"
+        },
+        "informacion": {
+          "telefono": "(+52) 614 426 5711",
+          "email": "soporte@procom2000.com.mx",
+          "direccion": "Av. Teófilo Borunda No. 2109 - Altos, Col. Centro, Chihuahua, México",
+          "horario": "Lun - Sab : 9:00 - 18:00 hrs",
+          "mapa" : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28008.815443833268!2d-106.10818886137662!3d28.656666491667973!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86ea435abaec3afb%3A0x2e28575f9a4ed03a!2sProCom!5e0!3m2!1ses!2smx!4v1783532583666!5m2!1ses!2smx"
+        }
+      }
+    }
+  ]
+}

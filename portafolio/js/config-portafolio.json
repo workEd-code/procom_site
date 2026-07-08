@@ -1,0 +1,182 @@
+{
+  "version": "1.0-portafolio",
+  "metadata": {
+    "title": "ProCom | Portafolio de Proyectos",
+    "description": "Soluciones tecnológicas reales para empresas.",
+    "favicon": "../assets/favicon/favicon.ico"
+  },
+  "theme": {
+    "colorPrimario": "#0d2b4b",
+    "colorSecundario": "#1d5a8a",
+    "colorAcento": "#f0b323"
+  },
+  "header": {
+    "titulo": "Soluciones que transforman",
+    "descripcion": "Cada proyecto es una historia de éxito. Conoce cómo ayudamos a nuestros clientes a dar el siguiente paso."
+  },
+  "proyectos": [
+    {
+      "imagen": "proyectos/mantenimiento1.jpg",
+      "video": "",
+      "galeria": [],
+      "titulo": "Mantenimiento preventivo integral",
+      "cliente": "Industrias Alimenticias S.A.",
+      "descripcion": "Renovación completa de equipos con limpieza profunda, actualización de firmware y optimización del sistema operativo. Cero fallas en 6 meses.",
+      "enlace": "#",
+      "categorias": ["Mantenimiento"]
+    },
+    {
+      "imagen": "",
+      "video": "proyectos/mantenimiento2.mp4",
+      "galeria": [],
+      "titulo": "Reparación urgente de servidor",
+      "cliente": "Hospital Ángeles",
+      "descripcion": "Diagnóstico y reemplazo de componentes en menos de 4 horas. El servidor volvió a funcionar sin pérdida de datos críticos.",
+      "enlace": "#",
+      "categorias": ["Mantenimiento"]
+    },
+    {
+      "imagen": "proyectos/mantenimiento3.jpg",
+      "video": "",
+      "galeria": [
+        "proyectos/mantenimiento3_1.jpg",
+        "proyectos/mantenimiento3_2.jpg"
+      ],
+      "titulo": "Mantenimiento de red de impresoras",
+      "cliente": "Bufete Jurídico Corporativo",
+      "descripcion": "Limpieza, calibración y configuración de 15 impresoras multifunción. Se redujo el tiempo de inactividad en un 80%.",
+      "enlace": "#",
+      "categorias": ["Mantenimiento", "Redes"]
+    },
+    {
+      "imagen": "proyectos/desarrollo1.jpg",
+      "video": "",
+      "galeria": [],
+      "titulo": "Sistema de punto de venta (POS) para restaurante",
+      "cliente": "Restaurante La Mesa",
+      "descripcion": "Aplicación a medida con gestión de órdenes, inventario y facturación electrónica. Integración con impresora térmica y lector de código QR.",
+      "enlace": "#",
+      "categorias": ["Desarrollo"]
+    },
+    {
+      "imagen": "",
+      "video": "proyectos/desarrollo2.mp4",
+      "galeria": [],
+      "titulo": "Portal de autogestión para empleados",
+      "cliente": "Comercializadora del Norte",
+      "descripcion": "Web app responsiva donde los empleados consultan nóminas, solicitan vacaciones y actualizan sus datos. Redujo un 60% las llamadas a RR.HH.",
+      "enlace": "#",
+      "categorias": ["Desarrollo"]
+    },
+    {
+      "imagen": "proyectos/desarrollo3.jpg",
+      "video": "",
+      "galeria": [
+        "proyectos/desarrollo3_1.jpg",
+        "proyectos/desarrollo3_2.jpg"
+      ],
+      "titulo": "CRM personalizado para aseguradora",
+      "cliente": "Seguros Confianza",
+      "descripcion": "Sistema de gestión de clientes, pólizas y siniestros adaptado a sus procesos. Automatización de recordatorios y reportes.",
+      "enlace": "#",
+      "categorias": ["Desarrollo", "Nube"]
+    },
+    {
+      "imagen": "proyectos/nube1.jpg",
+      "video": "",
+      "galeria": [],
+      "titulo": "Migración a Microsoft 365",
+      "cliente": "Distribuidora Nacional de Alimentos",
+      "descripcion": "Migración completa de correo, archivos y colaboración en 5 días sin pérdida de datos. Ahora trabajan desde cualquier sucursal.",
+      "enlace": "#",
+      "categorias": ["Nube"]
+    },
+    {
+      "imagen": "",
+      "video": "proyectos/nube2.mp4",
+      "galeria": [],
+      "titulo": "Implementación de Google Workspace",
+      "cliente": "Agencia Creativa Pixel",
+      "descripcion": "Configuración de cuentas, migración de correos y capacitación para 30 usuarios. Mejoró la colaboración remota en un 70%.",
+      "enlace": "#",
+      "categorias": ["Nube"]
+    },
+    {
+      "imagen": "proyectos/nube3.jpg",
+      "video": "",
+      "galeria": [
+        "proyectos/nube3_1.jpg",
+        "proyectos/nube3_2.jpg"
+      ],
+      "titulo": "Backup automático en AWS S3",
+      "cliente": "Estudio Contable Asociados",
+      "descripcion": "Configuración de copias de seguridad diarias con retención de 30 días. Recuperación ante desastres probada en 2 horas.",
+      "enlace": "#",
+      "categorias": ["Nube", "Desarrollo"]
+    },
+    {
+      "imagen": "proyectos/redes1.jpg",
+      "video": "",
+      "galeria": [],
+      "titulo": "Cableado estructurado categoría 6",
+      "cliente": "Grupo Industrial del Norte",
+      "descripcion": "Instalación de 120 puntos de red en oficinas corporativas, con certificación de canal y garantía de 15 años.",
+      "enlace": "#",
+      "categorias": ["Redes"]
+    },
+    {
+      "imagen": "",
+      "video": "proyectos/redes2.mp4",
+      "galeria": [],
+      "titulo": "Red WiFi empresarial de alta densidad",
+      "cliente": "Hotel Boutique Luna",
+      "descripcion": "Diseño e instalación de 15 access points con cobertura total en 3 pisos. Soporta hasta 200 dispositivos simultáneos sin interrupciones.",
+      "enlace": "#",
+      "categorias": ["Redes"]
+    },
+    {
+      "imagen": "proyectos/redes3.jpg",
+      "video": "",
+      "galeria": [
+        "proyectos/redes3_1.jpg",
+        "proyectos/redes3_2.jpg"
+      ],
+      "titulo": "Configuración de VPN para sucursales",
+      "cliente": "Farmacias Unidas",
+      "descripcion": "Conexión segura entre 8 sucursales y la oficina central mediante VPN IPsec. Monitoreo de tráfico y políticas de acceso.",
+      "enlace": "#",
+      "categorias": ["Redes", "Nube"]
+    },
+    {
+      "imagen": "proyectos/combinado1.jpg",
+      "video": "",
+      "galeria": [],
+      "titulo": "Renovación tecnológica integral",
+      "cliente": "Constructora Edifica",
+      "descripcion": "Mantenimiento de equipos, migración a nube híbrida y desarrollo de un sistema de control de obra. Solución llave en mano que mejoró la productividad en un 40%.",
+      "enlace": "#",
+      "categorias": ["Mantenimiento", "Nube", "Desarrollo"]
+    },
+    {
+      "imagen": "",
+      "video": "proyectos/combinado2.mp4",
+      "galeria": [],
+      "titulo": "Infraestructura para centro de llamadas",
+      "cliente": "Telemarketing Global",
+      "descripcion": "Cableado estructurado, instalación de servidor local con software de marcación predictiva y respaldo en la nube. Todo en tiempo récord de 2 semanas.",
+      "enlace": "#",
+      "categorias": ["Redes", "Desarrollo", "Nube"]
+    }
+  ],
+  "cta": {
+    "titulo": "¿Tienes un proyecto en mente?",
+    "texto": "Conversemos y descubre cómo podemos hacerlo realidad.",
+    "botonTexto": "Contáctanos",
+    "enlace": "../index.html#contacto"
+  },
+  "redesSociales": [
+    { "nombre": "WhatsApp", "url": "https://wa.me/525500000000", "icono": "whatsapp" },
+    { "nombre": "LinkedIn", "url": "https://linkedin.com/company/procom2000", "icono": "linkedin" },
+    { "nombre": "Facebook", "url": "https://facebook.com/procom2000", "icono": "facebook" }
+  ]
+}

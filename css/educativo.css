@@ -1,0 +1,29 @@
+:root {
+  --color-primario: #2d5a27;
+  --color-secundario: #4a7c42;
+  --color-acento: #f28c38;
+  --color-fondo: #ffffff;
+  --color-texto: #3b3b3b;
+  --color-texto-claro: #6b6b6b;
+  --color-borde: #dce1de;
+  --fuente-titulos: 'Roboto Slab', serif;
+  --fuente-texto: 'Nunito', sans-serif;
+  --border-radius: 20px;
+  --sombra-suave: 0 8px 20px rgba(0,0,0,0.06);
+  --sombra-media: 0 12px 28px rgba(0,0,0,0.1);
+}
+body { background: #fbfcf8; }
+.tipo-sobre-mi, .tipo-testimonios { background-color: #f4faf0; }
+.hero-contenido::before { background: rgba(45,90,39,0.65); }
+.tarjeta-servicio { background: #f0f7ee; border: none; }
+.tarjeta-servicio:hover { background: #e1f0db; }
+.servicio-icono { width: 70px; height: 70px; background: white; border-radius: 50%; padding: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+.testimonio { border-radius: 20px 20px 20px 0; position: relative; }
+.testimonio::after { content: ''; position: absolute; bottom: -15px; left: 30px; width: 0; height: 0; border-left: 15px solid transparent; border-right: 15px solid transparent; border-top: 20px solid white; }
+#toggle-menu { background: var(--color-acento); color: var(--color-primario); border-radius: 20px; }
+#menu-lateral { background: var(--color-primario); border-right: 4px solid var(--color-acento); border-radius: 0 20px 20px 0; font-family: var(--fuente-texto); }
+#menu-lateral nav a { border-radius: 12px; padding: 0.5rem 0.8rem; }
+#menu-lateral nav a:hover { background: rgba(255,255,255,0.15); }
+.menu-contacto { background: #1e4620; margin: 1.5rem -1.5rem -2rem; padding: 2rem 1.5rem; border-radius: 0 0 20px 0; }
+.menu-contacto h3 { color: var(--color-acento); font-family: var(--fuente-titulos); }
+.menu-redes-linea .icono-solo, .menu-contacto .icono-solo { background: var(--color-acento); color: var(--color-primario); border-radius: 50%; }

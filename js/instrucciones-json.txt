@@ -1,0 +1,86 @@
+================================================================
+   GUÍA DE ESTRUCTURA DEL config.json
+================================================================
+
+El archivo config.json controla TODA la información del sitio.
+Aquí se definen metadatos, tema, secciones, redes, etc.
+
+   ESTRUCTURA GENERAL
+   --------------------------------------------------------------
+   {
+     "version": "1.0-servicios",
+     "metadata": { ... },       // SEO, favicon
+     "theme": { ... },          // colores, fuentes
+     "sitio": { ... },          // datos del negocio
+     "redesSociales": [ ... ],  // redes con icono (Bootstrap)
+     "secciones": [ ... ]       // lista ordenada de secciones
+   }
+
+   SECCIONES
+   --------------------------------------------------------------
+   Cada objeto de "secciones" requiere:
+   - "id": identificador único (se usa como ancla #id).
+   - "etiquetaHtml": "header", "section", "footer", etc.
+   - "tipo": "hero", "sobre-mi", "servicios", "clientes",
+            "testimonios", "proceso", "cta", "faq", "contacto",
+            o cualquier tipo personalizado que agregues.
+   - "orden": número para ordenar (1,2,3...).
+   - "visible": true/false para mostrar u ocultar.
+   - "propiedades": objeto con datos específicos del tipo.
+
+   OPCIONALES (menú):
+   - "mostrarEnMenu": false → oculta esta sección del menú lateral.
+   - "menuIcono": "bi bi-house-door-fill" → ícono de Bootstrap.
+   - "menuIcono": "assets/iconos/mi-icono.svg" → imagen/vector.
+   - "aparicion": "Texto visible" → texto en el menú (si no se
+     especifica, se usa el id formateado).
+
+   PROPIEDADES POR TIPO DE SECCIÓN (resumen)
+   --------------------------------------------------------------
+   - hero: titulo, texto, imagenFondo, botonPrincipal { texto, enlace }
+   - sobre-mi: imagen, texto, alineacionImagen ("izquierda"/"derecha")
+   - servicios: tituloSeccion, columnas, items [ { icono, titulo, descripcion, enlace } ]
+   - clientes: tituloSeccion, columnas, items [ { logo, nombre } ]
+   - testimonios: tituloSeccion, items [ { texto, autor, cargo, foto } ]
+   - proceso: tituloSeccion, subtitulo, pasos [ { numero, icono, titulo, descripcion } ]
+   - cta: titulo, texto, boton { texto, enlace }, fondoColor (opcional)
+   - faq: tituloSeccion, preguntas [ { pregunta, respuesta } ]
+   - contacto: formulario { campos, botonTexto }, informacion { telefono, email, direccion, horario }
+
+   CÓMO AÑADIR UNA SECCIÓN PERSONALIZADA
+   --------------------------------------------------------------
+   1. Define un objeto con "tipo" único (ej: "galeria").
+   2. Agrega las propiedades que necesites (ej: "imagenes").
+   3. Asegúrate de crear la función renderizarGaleria() en main.js
+      y agregar el case correspondiente.
+   4. El menú la incluirá automáticamente a menos que pongas
+      "mostrarEnMenu": false.
+
+   REDES SOCIALES
+   --------------------------------------------------------------
+   - "icono" debe ser el nombre del ícono de Bootstrap sin "bi-".
+     Ej: "whatsapp", "facebook", "linkedin", "instagram".
+   - Si no existe, se usará un ícono genérico.
+
+   EJEMPLO DE SECCIÓN PERSONALIZADA (VIDEO)
+   --------------------------------------------------------------
+   {
+     "id": "video-promo",
+     "etiquetaHtml": "section",
+     "tipo": "video",
+     "orden": 10,
+     "visible": true,
+     "menuIcono": "bi bi-play-circle",
+     "propiedades": {
+       "tituloSeccion": "Nuestro video institucional",
+       "urlVideo": "https://www.youtube.com/embed/XXXXXXXX"
+     }
+   }
+
+   CONSEJOS
+   --------------------------------------------------------------
+   - Mantén las rutas de imágenes relativas a la raíz del proyecto
+     (ej: "assets/imagenes/hero/fondo.jpg").
+   - Usa "visible": false para desactivar temporalmente una sección.
+   - El orden de las secciones en la página depende de "orden".
+================================================================

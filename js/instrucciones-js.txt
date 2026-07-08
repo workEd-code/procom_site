@@ -1,0 +1,67 @@
+================================================================
+   GUÍA DE PERSONALIZACIÓN DEL main.js
+================================================================
+
+El archivo main.js lee config.json y renderiza toda la página.
+Para añadir nuevas secciones, sigue estos pasos:
+
+   1. CREAR FUNCIÓN DE RENDERIZADO
+   --------------------------------------------------------------
+   - Define una función renderizarNombre(props) que devuelva un
+     string HTML.
+   - Ejemplo para un video de YouTube:
+     function renderizarVideo(props) {
+       return `
+         <h2 class="titulo-seccion">${props.tituloSeccion}</h2>
+         <div class="video-contenedor">
+           <iframe src="${props.urlVideo}" ...></iframe>
+         </div>
+       `;
+     }
+
+   2. AGREGAR CASO EN EL SWITCH
+   --------------------------------------------------------------
+   - Dentro de construirPagina(), busca el switch(seccion.tipo).
+   - Agrega un nuevo caso:
+     case 'video':
+       elemento.innerHTML = renderizarVideo(seccion.propiedades);
+       break;
+
+   3. MODIFICAR EL MENÚ LATERAL
+   --------------------------------------------------------------
+   - Para ocultar una sección del menú, agrega en config.json
+     "mostrarEnMenu": false.
+   - Para añadir un ícono, usa "menuIcono" con una clase Bootstrap
+     (bi bi-...) o ruta de imagen.
+   - El menú se genera automáticamente a partir de las secciones
+     visibles y con mostrarEnMenu !== false.
+
+   4. CONTENIDO EXTERNO (IFRAMES, WIDGETS)
+   --------------------------------------------------------------
+   - Para insertar código HTML externo, la función de renderizado
+     puede devolverlo directamente. Ej: iframe de Google Maps.
+   - Por seguridad, si el contenido proviene de fuentes no
+     confiables, considera sanitizarlo (puedes usar DOMPurify).
+   - Para widgets que requieren JS (como formularios de HubSpot),
+     devuelve el div contenedor y luego en el main.js inicializa
+     el script necesario después de construir la página.
+
+   5. INTERACTIVIDAD ADICIONAL
+   --------------------------------------------------------------
+   - Si tu sección necesita lógica (ej: slider, lightbox), crea
+     una función init...() y llámala después de agregar la sección
+     al DOM, similar a inicializarFaq().
+   - Ejemplo: function inicializarGaleria() { ... }
+
+   6. MENÚ PLEGABLE EN ESCRITORIO
+   --------------------------------------------------------------
+   - El botón #menu-toggle-min se crea automáticamente y añade la
+     clase .menu-minimizado al #menu-lateral.
+   - No necesitas modificar nada; el CSS hace la animación.
+
+   7. DEPURACIÓN
+   --------------------------------------------------------------
+   - Si una sección no aparece, verifica que config.json tenga
+     "visible": true y el "tipo" coincida con el case del switch.
+   - Revisa la consola (F12) para errores.
+================================================================

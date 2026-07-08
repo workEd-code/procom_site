@@ -1,0 +1,69 @@
+================================================================
+   GUÍA DE PERSONALIZACIÓN DEL CSS
+================================================================
+
+Este archivo estilos.css define la apariencia base de todas las
+secciones. Para cambiar colores, fuentes o bordes, modifica las
+variables en el bloque :root.
+
+   VARIABLES PRINCIPALES
+   --------------------------------------------------------------
+   --color-primario      : color principal (fondos, títulos)
+   --color-secundario    : color secundario (enlaces, hover)
+   --color-acento        : color de acento (botones, subrayados)
+   --fuente-titulos      : fuente para h1, h2, h3
+   --fuente-texto        : fuente del cuerpo
+   --border-radius       : redondeo de bordes global
+   --sombra-suave/media  : sombras de tarjetas
+
+   CAMBIO DE TEMA
+   --------------------------------------------------------------
+   - Para aplicar un tema (moderno, artístico, etc.), copia el
+     bloque de tema al FINAL del archivo estilos.css o en un
+     archivo separado.
+   - El tema sobrescribirá las variables y algunas clases
+     específicas del menú o secciones.
+
+   CÓMO ESTILIZAR UNA NUEVA SECCIÓN
+   --------------------------------------------------------------
+   1. En config.json, asigna un "tipo" único (ej: "video").
+   2. En estilos.css, crea clases específicas usando el prefijo
+      .tipo-video o .video-contenedor.
+   3. Respeta la nomenclatura .tipo-{nombre} para coherencia.
+      Ejemplo:
+      .tipo-video { max-width: 100%; padding: 4rem 2rem; }
+      .video-contenedor { max-width: 800px; margin: 0 auto; }
+
+   MENÚ LATERAL
+   --------------------------------------------------------------
+   - El ancho base es 260px. Puedes cambiarlo en #menu-lateral.
+   - El estado minimizado se controla con la clase .menu-minimizado.
+   - Para ocultar el bloque de contacto al minimizar, se usa
+     #menu-lateral.menu-minimizado .menu-contacto { display:none; }
+   - Los iconos de redes se alinean en una línea con .menu-redes-linea
+     (flex-wrap: nowrap).
+   - Si quieres cambiar el tamaño de los iconos de contacto, modifica
+     .menu-contacto .icono-solo (width, height).
+
+   OVERLAY (solo en móvil)
+   --------------------------------------------------------------
+   - El overlay se activa con #menu-overlay.visible. El efecto blur
+     se define con backdrop-filter.
+   - Solo el tema moderno lo mantiene con fondo claro y blur; los
+     demás pueden sobrescribir el color de fondo o quitar el blur.
+
+   RESPONSIVE
+   --------------------------------------------------------------
+   - Puntos de quiebre: 768px para móvil (menú off-canvas),
+     769px para escritorio (menú fijo).
+   - Las grids usan auto-fit y minmax para adaptarse.
+   - Puedes agregar más media queries según necesites.
+
+   CONSEJOS
+   --------------------------------------------------------------
+   - Usa el inspector del navegador (F12) para probar cambios
+     en tiempo real.
+   - Si añades animaciones, usa transiciones suaves (0.3s).
+   - No modifiques las clases .seccion ni .tipo-... si no es
+     necesario; son generadas por el JS.
+================================================================

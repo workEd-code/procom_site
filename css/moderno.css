@@ -1,0 +1,75 @@
+:root {
+  --color-primario: #0a2540;
+  --color-secundario: #0070f3;
+  --color-acento: #ff6b35;
+  --color-fondo: #ffffff;
+  --color-texto: #1a1a1a;
+  --color-texto-claro: #4a5568;
+  --color-borde: #e2e8f0;
+  --fuente-titulos: 'Poppins', sans-serif;
+  --fuente-texto: 'Open Sans', sans-serif;
+  --border-radius: 12px;
+  --sombra-suave: 0 5px 15px rgba(0,0,0,0.05);
+  --sombra-media: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.tipo-sobre-mi, .tipo-testimonios { background-color: #f5f7fa; }
+
+.hero-contenido::before {
+  background: linear-gradient(135deg, rgba(10,37,64,0.8) 0%, rgba(0,112,243,0.6) 100%);
+}
+
+.tarjeta-servicio {
+  border-left: 4px solid var(--color-secundario);
+  text-align: left;
+  align-items: flex-start;
+}
+.tarjeta-servicio .servicio-icono {
+  width: 48px; height: 48px;
+  background: rgba(0,112,243,0.1);
+  padding: 10px;
+  border-radius: 50%;
+}
+
+/* Menú moderno */
+#toggle-menu {
+  background: white;
+  color: var(--color-secundario);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border: 1px solid #e2e8f0;
+}
+#menu-lateral {
+  background: white;
+  color: var(--color-texto);
+  border-right: 1px solid #e2e8f0;
+  box-shadow: 2px 0 20px rgba(0,0,0,0.05);
+}
+#menu-lateral nav a {
+  color: var(--color-texto-claro);
+}
+#menu-lateral nav a:hover {
+  background: #f0f4ff;
+  color: var(--color-secundario);
+}
+.menu-contacto {
+  border-top: 1px solid #e2e8f0;
+  background: transparent;
+}
+.menu-contacto h3 { color: var(--color-primario); }
+.menu-contacto p { color: var(--color-texto-claro); }
+.menu-redes-linea .icono-solo, .menu-contacto .icono-solo {
+  background: #f5f7fa;
+  color: var(--color-secundario);
+}
+.menu-redes-linea .icono-solo:hover, .menu-contacto .icono-solo:hover {
+  background: var(--color-secundario);
+  color: white;
+}
+
+/* Overlay en móvil con blur */
+@media (max-width: 768px) {
+  #menu-overlay {
+    background: rgba(255,255,255,0.4);
+    backdrop-filter: blur(8px);
+  }
+}

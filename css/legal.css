@@ -1,0 +1,27 @@
+:root {
+  --color-primario: #0b1c2e;
+  --color-secundario: #1a3b5d;
+  --color-acento: #c5a14a;
+  --color-fondo: #f9f7f2;
+  --color-texto: #2c2c2c;
+  --color-texto-claro: #5c5c5c;
+  --color-borde: #d4c9b5;
+  --fuente-titulos: 'Georgia', serif;
+  --fuente-texto: 'Arial', sans-serif;
+  --border-radius: 2px;
+  --sombra-suave: none;
+  --sombra-media: none;
+}
+.tipo-sobre-mi, .tipo-testimonios { background-color: #f4f0e8; }
+.hero-contenido::before { background: rgba(11,28,46,0.75); }
+.hero-texto h1 { font-weight: normal; letter-spacing: 1px; text-transform: uppercase; }
+.tarjeta-servicio { border: 1px solid var(--color-borde); border-top: 3px solid var(--color-acento); box-shadow: none; }
+.tarjeta-servicio:hover { border-color: var(--color-acento); background: #fffdf7; transform: none; box-shadow: none; }
+#toggle-menu { background: var(--color-acento); color: var(--color-primario); border-radius: 2px; }
+#menu-lateral { background: var(--color-primario); border-right: 3px solid var(--color-acento); font-family: var(--fuente-titulos); }
+#menu-lateral nav a { text-transform: uppercase; letter-spacing: 0.8px; font-size: 0.9rem; border-bottom: 1px solid rgba(197,161,74,0.3); }
+#menu-lateral nav a:hover { color: var(--color-acento); border-bottom-color: var(--color-acento); }
+.menu-contacto { background: rgba(197,161,74,0.1); border-top: 2px solid var(--color-acento); margin: 1.5rem -1.5rem -2rem; padding: 1.5rem; }
+.menu-contacto h3 { color: var(--color-acento); text-transform: uppercase; }
+.menu-redes-linea .icono-solo, .menu-contacto .icono-solo { background: transparent; border: 1px solid var(--color-acento); color: var(--color-acento); border-radius: 2px; }
+.menu-redes-linea .icono-solo:hover, .menu-contacto .icono-solo:hover { background: var(--color-acento); color: var(--color-primario); }

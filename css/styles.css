@@ -1,0 +1,830 @@
+/* ============================================================
+   RESET Y CONFIGURACIÓN BASE
+   ============================================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--fuente-texto, 'Inter', sans-serif);
+  color: var(--color-texto, #2d3748);
+  background-color: var(--color-fondo, #ffffff);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ============================================================
+   VARIABLES CSS
+   ============================================================ */
+:root {
+  --color-primario: #1a365d;
+  --color-secundario: #2b6cb0;
+  --color-acento: #d69e2e;
+  --color-fondo: #ffffff;
+  --color-texto: #1a202c;
+  --color-texto-claro: #4a5568;
+  --color-borde: #e2e8f0;
+  --fuente-titulos: 'Playfair Display', Georgia, serif;
+  --fuente-texto: 'Inter', system-ui, sans-serif;
+  --max-ancho: 1200px;
+  --espaciado-seccion: 5rem;
+  --border-radius: 8px;
+  --sombra-suave: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+  --sombra-media: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+}
+
+/* ============================================================
+   TIPOGRAFÍA
+   ============================================================ */
+h1, h2, h3 {
+  font-family: var(--fuente-titulos);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-primario);
+}
+
+h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); }
+h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
+h3 { font-size: 1.3rem; }
+
+.titulo-seccion {
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+  padding-bottom: 0.8rem;
+}
+
+.titulo-seccion::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: var(--color-acento);
+  margin: 0.8rem auto 0;
+}
+
+/* ============================================================
+   LAYOUT GENERAL DE SECCIONES
+   ============================================================ */
+.seccion {
+  padding: var(--espaciado-seccion) 2rem;
+  max-width: var(--max-ancho);
+  margin: 0 auto;
+}
+
+.tipo-hero {
+  max-width: 100%;
+  padding: 0;
+}
+
+.tipo-sobre-mi,
+.tipo-testimonios {
+  background-color: #f8fafc;
+}
+
+/* ============================================================
+   BOTONES
+   ============================================================ */
+.boton-primario,
+.boton-secundario {
+  display: inline-block;
+  padding: 0.85rem 2rem;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
+  text-align: center;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.boton-primario {
+  background-color: var(--color-acento);
+  color: #fff;
+}
+
+.boton-primario:hover {
+  background-color: #b7791f;
+  transform: translateY(-2px);
+  box-shadow: var(--sombra-media);
+}
+
+.boton-secundario {
+  background-color: transparent;
+  color: var(--color-primario);
+  border-color: var(--color-primario);
+}
+
+.boton-secundario:hover {
+  background-color: var(--color-primario);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero-contenido {
+  min-height: 85vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-contenido::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 1;
+}
+
+.hero-texto {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  max-width: 750px;
+  padding: 2rem;
+}
+
+.hero-texto h1 {
+  color: white;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+.hero-texto p {
+  font-size: 1.15rem;
+  margin: 1.2rem 0 2rem;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+/* ============================================================
+   SOBRE MÍ
+   ============================================================ */
+.sobre-mi {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.sobre-mi.img-der {
+  flex-direction: row-reverse;
+}
+
+.sobre-mi-imagen {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: var(--sombra-suave);
+  flex-shrink: 0;
+}
+
+.sobre-mi-texto {
+  flex: 1 1 300px;
+}
+
+.sobre-mi-texto p {
+  font-size: 1.1rem;
+  color: var(--color-texto-claro);
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .sobre-mi {
+    flex-direction: column;
+    text-align: center;
+  }
+  .sobre-mi-imagen {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+  }
+}
+
+/* ============================================================
+   SERVICIOS
+   ============================================================ */
+.servicios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.tarjeta-servicio {
+  background: white;
+  padding: 2rem 1.5rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--sombra-suave);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tarjeta-servicio:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--sombra-media);
+}
+
+.servicio-icono {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 1.2rem;
+}
+
+.tarjeta-servicio h3 {
+  margin-bottom: 0.8rem;
+}
+
+.tarjeta-servicio p {
+  color: var(--color-texto-claro);
+  font-size: 0.95rem;
+  flex-grow: 1;
+}
+
+.tarjeta-servicio .boton-secundario {
+  margin-top: 1.5rem;
+  width: 100%;
+}
+
+/* ============================================================
+   CLIENTES
+   ============================================================ */
+.clientes-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.cliente-logo {
+  flex: 0 0 160px;
+  padding: 1rem;
+  background: white;
+  border-radius: var(--border-radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  filter: grayscale(100%);
+  opacity: 0.7;
+  transition: all 0.3s;
+}
+
+.cliente-logo:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+  box-shadow: var(--sombra-suave);
+}
+
+.cliente-logo img {
+  max-height: 60px;
+  width: auto;
+}
+
+/* ============================================================
+   TESTIMONIOS
+   ============================================================ */
+.testimonios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.testimonio {
+  background: white;
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--sombra-suave);
+}
+
+.testimonio blockquote {
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--color-texto-claro);
+  margin-bottom: 1.5rem;
+  position: relative;
+  padding-left: 1.5rem;
+  border-left: 4px solid var(--color-acento);
+}
+
+.testimonio-autor {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.testimonio-foto {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonio-autor strong {
+  display: block;
+  font-size: 0.95rem;
+}
+
+.testimonio-autor span {
+  font-size: 0.85rem;
+  color: var(--color-texto-claro);
+}
+
+/* ============================================================
+   PROCESO
+   ============================================================ */
+.seccion-subtitulo {
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--color-texto-claro);
+  margin-bottom: 3rem;
+  margin-top: -1.5rem;
+}
+
+.proceso-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.proceso-paso {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--sombra-suave);
+  position: relative;
+  transition: transform 0.3s;
+}
+
+.proceso-paso:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--sombra-media);
+}
+
+.proceso-paso-numero {
+  font-family: var(--fuente-titulos);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-acento);
+  margin-bottom: 0.5rem;
+}
+
+.proceso-paso-icono {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 1rem;
+}
+
+.proceso-paso h3 {
+  margin-bottom: 0.7rem;
+}
+
+.proceso-paso p {
+  color: var(--color-texto-claro);
+  font-size: 0.95rem;
+}
+
+/* ============================================================
+   CTA SECUNDARIO
+   ============================================================ */
+.tipo-cta {
+  max-width: 100%;
+  padding: 4rem 2rem;
+}
+
+.cta-contenido {
+  max-width: var(--max-ancho);
+  margin: 0 auto;
+  text-align: center;
+  padding: 4rem 2rem;
+  border-radius: var(--border-radius);
+  color: white;
+}
+
+.cta-contenido h2 {
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.cta-contenido p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  opacity: 0.95;
+}
+
+.cta-contenido .boton-primario {
+  background-color: white;
+  color: var(--color-primario);
+  border: none;
+}
+
+.cta-contenido .boton-primario:hover {
+  background-color: var(--color-acento);
+  color: white;
+}
+
+/* ============================================================
+   FAQ
+   ============================================================ */
+.faq-contenedor {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.faq-pregunta {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 1.2rem 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  color: var(--color-texto);
+  transition: color 0.2s;
+}
+
+.faq-pregunta:hover {
+  color: var(--color-secundario);
+}
+
+.faq-icono {
+  font-size: 1.5rem;
+  font-weight: 300;
+  line-height: 1;
+  transition: transform 0.3s;
+}
+
+.faq-respuesta {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.4s ease;
+  padding: 0 1rem;
+  color: var(--color-texto-claro);
+}
+
+.faq-respuesta--abierta {
+  max-height: 300px;
+  padding-bottom: 1.5rem;
+}
+
+/* ============================================================
+   CONTACTO
+   ============================================================ */
+.contacto-contenedor {
+  display: flex;
+  gap: 3rem;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.contacto-formulario {
+  flex: 1 1 500px;
+}
+
+.contacto-formulario h2 {
+  margin-bottom: 1.5rem;
+}
+
+.contacto-formulario form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contacto-formulario input,
+.contacto-formulario textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--border-radius);
+  font-family: inherit;
+  font-size: 1rem;
+  transition: border 0.2s;
+}
+
+.contacto-formulario input:focus,
+.contacto-formulario textarea:focus {
+  outline: none;
+  border-color: var(--color-secundario);
+  box-shadow: 0 0 0 3px rgba(43,108,176,0.1);
+}
+
+.contacto-formulario button {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.contacto-info {
+  flex: 0 0 280px;
+  background: white;
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--sombra-suave);
+}
+
+.contacto-info h3 {
+  margin-bottom: 1.2rem;
+}
+
+.contacto-info p {
+  margin-bottom: 0.8rem;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+@media (max-width: 768px) {
+  .contacto-contenedor {
+    flex-direction: column;
+  }
+  .contacto-info {
+    flex: 1 1 auto;
+  }
+}
+
+/* ============================================================
+   MENÚ LATERAL (HAMBURGUESA UNIFICADO + MINIMIZADO)
+   ============================================================ */
+#toggle-menu {
+  position: fixed;
+  top: 1rem;
+  z-index: 1100;
+  background: var(--color-primario);
+  color: white;
+  border: none;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 1.6rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+#toggle-menu:hover {
+  transform: scale(1.1);
+}
+
+#menu-lateral {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 260px;
+  height: 100vh;
+  background-color: var(--color-primario);
+  color: white;
+  padding: 2rem 1.5rem;
+  z-index: 1000;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(-100%);
+  transition: transform 0.35s ease, width 0.3s ease, padding 0.3s ease;
+}
+
+#menu-lateral.menu-abierto {
+  transform: translateX(0);
+}
+
+/* Estado minimizado (solo escritorio) */
+#menu-lateral.menu-minimizado {
+  width: 70px;
+  padding: 2rem 0.8rem;
+}
+
+#menu-lateral.menu-minimizado nav a {
+  justify-content: center;
+}
+
+#menu-lateral.menu-minimizado .menu-texto,
+#menu-lateral.menu-minimizado .menu-contacto {
+  display: none;
+}
+
+#menu-lateral nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#menu-lateral nav li {
+  margin-bottom: 0.8rem;
+}
+
+#menu-lateral nav a {
+  color: rgba(255,255,255,0.85);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.5rem;
+  border-radius: var(--border-radius);
+  transition: all 0.2s;
+}
+
+#menu-lateral nav a:hover {
+  color: var(--color-acento);
+  background: rgba(255,255,255,0.1);
+}
+
+.menu-texto {
+  display: inline;
+}
+
+/* Bloque de contacto */
+.menu-contacto {
+  margin-top: auto;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  font-size: 0.9rem;
+  transition: opacity 0.2s;
+}
+
+.menu-contacto h3 {
+  font-family: var(--fuente-titulos);
+  font-size: 1.1rem;
+  margin-bottom: 0.8rem;
+  color: inherit;
+}
+
+.menu-contacto p {
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: rgba(255,255,255,0.8);
+}
+
+.menu-contacto a {
+  color: inherit;
+}
+
+/* Línea de iconos de contacto (email + redes) */
+.menu-redes-linea {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+/* Iconos solo (email y redes) */
+.menu-contacto .icono-solo {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.1);
+  border-radius: 50%;
+  font-size: 1.1rem;
+  color: inherit;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.menu-contacto .icono-solo:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+/* Overlay (solo móvil) */
+#menu-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(6px);
+  z-index: 999;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+#menu-overlay.visible {
+  display: block;
+  opacity: 1;
+}
+
+/* Ajustes responsive */
+@media (max-width: 768px) {
+  #menu-lateral {
+    width: 260px;           /* siempre ancho completo en móvil */
+    transform: translateX(-100%);
+  }
+  #menu-lateral.menu-abierto {
+    transform: translateX(0);
+  }
+  #menu-lateral.menu-minimizado {
+    width: 260px;           /* no se minimiza en móvil, pero podemos mantener */
+  }
+  #menu-lateral.menu-minimizado .menu-texto,
+  #menu-lateral.menu-minimizado .menu-contacto {
+    display: flex;          /* en móvil, si por error se minimiza, mostramos todo */
+  }
+}
+
+@media (min-width: 769px) {
+  #menu-lateral {
+    transform: translateX(0); /* siempre visible */
+  }
+  /* En escritorio no se usa off‑canvas, la clase menu-abierto no tiene efecto */
+}
+
+/* ============================================================
+   UTILIDADES
+   ============================================================ */
+.text-center { text-align: center; }
+.mt-1 { margin-top: 1rem; }
+.mt-2 { margin-top: 2rem; }
+
+/* ============================================================
+   WHATSAPP FLOTANTE
+   ============================================================ */
+.whatsapp-flotante {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 1200;
+  background: #25d366;
+  color: white;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+}
+
+.whatsapp-flotante:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+/* ============================================================
+   FOOTER SITIO
+   ============================================================ */
+.footer-sitio {
+  background-color: var(--color-primario);
+  color: rgba(255,255,255,0.8);
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.9rem;
+}
+
+.footer-sitio p {
+  margin: 0;
+}
+
+.footer-sitio small {
+  display: block;
+  margin-top: 0.3rem;
+  opacity: 0.7;
+}
